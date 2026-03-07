@@ -62,91 +62,91 @@ const good = [
     },{
         id:"12",
         name:"Kizhi Paratta",
-        image:"http://localhost:3000/images/Kizhi Paratta.webp",
+        image:"https://th.bing.com/th/id/OIP.tvbkaaFSud1yVfIcfTKrAgHaGN?w=199&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"150"
     },
     {
         id:"13",
         name:"Lemon Rise",
-        image:"http://localhost:3000/images/Kizhi Paratta.webp",
+        image:"https://th.bing.com/th/id/OIP.GKszrzNF55RqnHNMzvi72gHaHa?w=177&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"45"
     },{
          id:"14",
         name:"50 biscuts",
-        image:"http://localhost:3000/images/50 busit.jpeg",
+        image:"https://th.bing.com/th/id/OIP.FDRPLjK6U39-tvDdxXiHJAHaHa?w=180&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"15"
     },{
          id:"14",
         name:"Apple Jusice",
-        image:"http://localhost:3000/images/apple jusice.jpeg",
+        image:"https://th.bing.com/th/id/OIP.-2hSY3oxMI__uc8t2yDaYwHaHx?w=165&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"23"
     },{
            id:"15",
         name:"Dairy Milk Chocolate",
-        image:"http://localhost:3000/images/Dairy Mik chocolate.jpeg",
+        image:"https://th.bing.com/th/id/OIP.5nxWH5jOTc6ZZhR4WrEIzgHaHa?w=196&h=196&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"100"
     },
     {
            id:"16",
         name:" Orange Jusice",
-        image:"http://localhost:3000/images/jusice.jpeg",
+        image:"https://th.bing.com/th/id/OIP.E0liK6RGIl6JgEDWhF9_0QHaFa?w=246&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"30"
     },{
          id:"17",
         name:" Kit Kat Chocolate ",
-        image:"http://localhost:3000/images/Kit kat chocolate.jpeg",
+        image:"https://th.bing.com/th/id/OIP.C-nRlWa0ezPv4GLrjEix3gHaFS?w=278&h=199&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"120"
     },{
         
          id:"17",
         name:" Lays ",
-        image:"http://localhost:3000/images/lays.jpeg",
+        image:"https://th.bing.com/th/id/OIP.vuxaTuKSL4AsrOcVz_92aQHaHW?w=196&h=195&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"10"
     },{
          id:"17",
         name:" Milk Biscuits ",
-        image:"http://localhost:3000/images/milk biscuits.jpeg",
+        image:"https://th.bing.com/th/id/OIP.th11Ok6v-4aSM4Ea7jaFKwHaHa?w=170&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"16"
     },{
          id:"17",
-        name:" Milk Biscuits ",
-        image:"http://localhost:3000/images/milk biscuits.jpeg",
+        name:" Munch Chocolate ",
+        image:"https://th.bing.com/th/id/OIP.Tbhi11j7OCXT_E-gwN6ADQHaHa?w=200&h=200&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"16"
     },{
          id:"17",
         name:" Snacks ",
-        image:"http://localhost:3000/images/snacks cheap.jpeg",
+        image:"https://th.bing.com/th/id/OIP.TDY67T4D35g7A2rTE1INsAHaFW?w=233&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"55"
     },{
           id:"17",
         name:" Vegetables ",
-        image:"http://localhost:3000/images/vegeatble g.jpeg",
+        image:"https://th.bing.com/th/id/OIP.r7L6ITTGEtR3RB4-hqrKSwHaF7?w=205&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"300"
     },
     {
           id:"20",
         name:" GoodDay Biscuts ",
-        image:"http://localhost:3000/images/goodday.webp",
+        image:"https://th.bing.com/th/id/OIP.j8QmDAo7O_TpKCvSRVM7kwHaD7?w=311&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"5"
     },{
          id:"21",
         name:" Black Cake ",
-        image:"http://localhost:3000/images/Black cake.webp",
+        image:"https://th.bing.com/th/id/OIP.ONyXb6wXu2YPebjVvcvH0QHaGY?w=197&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"50"
     },{
           id:"22",
         name:" 5 Star Chocolate ",
-        image:"http://localhost:3000/images/5 star.webp",
+        image:"https://th.bing.com/th/id/OIP.WvhAsvx-fAagVgdGpEWQhQHaDR?w=319&h=154&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"50"
     },{
         id:"23",
         name:" Chocolate ",
-        image:"http://localhost:3000/images/chocolate.webp",
+        image:"https://th.bing.com/th/id/OIP.xiiapGsGTbrQ-J_FvGGbGwHaHa?w=174&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"500"
     },{
         id:"24",
         name:" Vegetable Sandwiches ",
-        image:"http://localhost:3000/images/Sandwiches.webp",
+        image:"https://th.bing.com/th/id/OIP.GSrB1QTKQdMIt5DvqBZgtwHaFW?w=258&h=186&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"300"
     },
     {
@@ -157,25 +157,35 @@ const good = [
     },{
 id:"26",
         name:" 7 Up Justice",
-        image:"http://localhost:3000/images/7up.webp",
+        image:"https://th.bing.com/th/id/OIP.S14ynEg5BVEdSPwiupB4bgHaGu?w=196&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"70"
 
     }
     ,{
 id:"27",
         name:" Ice cream",
-        image:"http://localhost:3000/images/icrea.webp",
+        image:"https://th.bing.com/th/id/OIP.favopAjV16tXOcghKBADiAHaHa?w=182&h=181&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"70"
 
     },{
         id:"28",
         name:" Ice cream",
-        image:"http://localhost:3000/images/Icean.webp",
+        image:"https://th.bing.com/th/id/OIP.Tqne_6K6hU8svHOIeAvkpAHaEo?w=264&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         price:"70"
 
     },{
         id:"29",
         name:"Fish Fry",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHursdRUNaNiTTG1_RatXAjBiG9MHOil1Uiw&s",price:"60"
+    },{
+        id:"30",
+        name:"Chicken 65",
+        image:"https://th.bing.com/th/id/OIP.b8l1N4BGVRzs96nFp16KvAHaFj?w=202&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",price:"150"
+    },
+    {
+        id:"31"
+        ,name:"Samosa",
+        image:"https://th.bing.com/th/id/OIP.Shmb2NJhwSnQsiK0F66yogHaHD?w=201&h=192&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
+        price:"15"
     }
 ]
 router.get('/', function(req, res, next) {
